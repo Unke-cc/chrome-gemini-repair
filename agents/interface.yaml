@@ -1,0 +1,4 @@
+interface:
+  display_name: "Chrome Gemini 修复"
+  short_description: "恢复 Chrome 里消失的 Gemini 入口"
+  default_prompt: "使用 $chrome-gemini-repair 修复 Chrome 里消失的 Gemini 入口。"
