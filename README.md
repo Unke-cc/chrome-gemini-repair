@@ -1,6 +1,6 @@
 # Chrome Gemini Repair
 
-让 Chrome 的 Gemini 入口和侧边栏在 macOS 上重新可用。
+让 Chrome 的 Gemini 入口和侧边栏在 macOS 和 Windows 上重新可用。
 
 这个技能处理两个经常被混为一谈的故障：
 
@@ -35,6 +35,12 @@ cp -R chrome-gemini-repair ~/.codex/skills/
 2. 在 `Local State` 的 `browser.enabled_labs_experiments` 里加 `enable-quic@2`（即 `chrome://flags` 里的 Experimental QUIC protocol → Disabled）。
 
 两条都做完再启动 Chrome。
+
+Windows 的 `Local State` 在 `%LOCALAPPDATA%\Google\Chrome\User Data\Local State`，命令里已自动判断平台。
+
+## 换地区
+
+脚本默认把地区写成 `us`。想跟你的节点保持一致，设 `COUNTRY=jp`（或 `sg`、`tw`）再跑，只要落在 Gemini 支持的国家里就行。
 
 ## 不适用
 
